@@ -1,1 +1,3 @@
 Audacity
+Inkscape
+Kdenlive
